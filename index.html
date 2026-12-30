@@ -1,0 +1,948 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Muskan | Software Testing Portfolio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body class="bg-slate-950 text-white">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="bg-slate-900 sticky top-0 z-50 shadow-lg">
+
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <!-- Logo -->
+            <a href="#home" class="text-2xl font-bold text-sky-400">
+                Muskan<span class="text-white">.</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-6 text-sm lg:text-base">
+
+                <a href="#home" class="hover:text-sky-400">Home</a>
+
+                <a href="#about" class="hover:text-sky-400">About</a>
+
+                <a href="#skills" class="hover:text-sky-400">Skills</a>
+
+                <a href="#experience" class="hover:text-sky-400">Experience</a>
+
+                <a href="#projects" class="hover:text-sky-400">Projects</a>
+
+                <a href="#education" class="hover:text-sky-400">Education</a>
+
+                <a href="#certifications"class="hover:text-sky-400 transition">Certifications </a>
+
+                <a href="#contact" class="hover:text-sky-400">Contact</a>
+
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn"
+                class="md:hidden text-2xl text-sky-400"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu"
+            class="hidden md:hidden bg-slate-800 px-6 pb-5">
+
+            <a href="#home" class="block py-3 hover:text-sky-400">Home</a>
+
+            <a href="#about" class="block py-3 hover:text-sky-400">About</a>
+
+            <a href="#skills" class="block py-3 hover:text-sky-400">Skills</a>
+
+            <a href="#experience" class="block py-3 hover:text-sky-400">Experience</a>
+
+            <a href="#projects" class="block py-3 hover:text-sky-400">Projects</a>
+
+            <a href="#education" class="block py-3 hover:text-sky-400">Education</a>
+
+            <a href="#certifications" class="block py-2 hover:text-sky-400"> Certifications </a>
+
+            <a href="#contact" class="block py-3 hover:text-sky-400">Contact</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section id="home" class="min-h-[85vh] flex items-center">
+
+        <div class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
+
+            <!-- Left Content -->
+            <div>
+
+                <p class="text-sky-400 text-lg mb-3">
+                    Hello, I'm
+                </p>
+
+                <h1 class="text-5xl md:text-6xl font-bold mb-5">
+                    Muskan
+                </h1>
+
+                <h2 class="text-2xl md:text-3xl font-semibold text-sky-400 mb-6">
+                    Software Testing & QA Enthusiast
+                </h2>
+
+                <p class="text-gray-300 leading-8 mb-8">
+                    A Computer Science graduate with practical experience
+                    in software development and software testing.
+                    Skilled in Manual Testing, Automation Testing,
+                    Core Java, Selenium, SQL Server and C#.
+                    Passionate about learning new technologies
+                    and delivering quality software.
+                </p>
+
+                <!-- Buttons -->
+                <div class="flex flex-wrap gap-4">
+
+                    <a href="#contact"
+                    class="bg-sky-500 hover:bg-sky-600 px-7 py-3 rounded-lg font-semibold transition">
+                        Contact Me
+                    </a>
+
+                    <a href="Muskanresume.pdf" download
+                    class="border border-sky-400 hover:bg-sky-400 hover:text-black px-7 py-3 rounded-lg transition">
+                        Download Resume
+                    </a>
+
+                </div>
+
+                <!-- Social Links -->
+                <div class="flex gap-6 mt-8 text-2xl">
+
+                    <a href="https://github.com/Muskan143"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hover:text-sky-400">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/muskan143/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hover:text-sky-400">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a href="https://leetcode.com/me-muskan"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hover:text-sky-400">
+                        <i class="fa-solid fa-code"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Profile Image -->
+            <div class="flex justify-center">
+
+                <div class="p-3 border-2 border-sky-400 rounded-full">
+
+                    <img src="muskan pic.jpg"
+                    alt="Muskan Profile Photo"
+                    class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section id="about" class="bg-slate-900 py-20 px-6">
+
+        <div class="max-w-5xl mx-auto text-center">
+
+            <h2 class="text-4xl font-bold mb-8">
+                About <span class="text-sky-400">Me</span>
+            </h2>
+
+            <p class="text-gray-300 leading-8 text-lg">
+
+                I have completed my B.Tech in Computer Science
+                and Engineering from HR Institute of Technology,
+                Ghaziabad.  
+
+                I have three months of internship experience at
+                iVerticals IT Solutions Pvt. Ltd., where I worked
+                with C#, .NET Framework and SQL Server.   
+
+                I also completed six months of Software Testing training
+                at QSpiders - Software Testing Training Institute, where I learned Manual Testing,
+                Automation Testing, Core Java, Selenium WebDriver,
+                SQL Server, and Data Structures and Algorithms (DSA).  
+
+                I enjoy working on practical projects, exploring
+                new technologies and improving my technical skills.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS SECTION ================= -->
+
+    <section id="skills" class="py-20 px-6">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-center mb-4">
+                Technical <span class="text-sky-400">Skills</span>
+            </h2>
+
+            <p class="text-gray-400 text-center mb-12">
+                Technologies and tools I have learned and worked with.
+            </p>
+
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+                <!-- Skill 1 -->
+                <div class="bg-slate-900 p-7 rounded-xl text-center hover:bg-slate-800 transition">
+                    <i class="fa-solid fa-bug text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-bold">Manual Testing</h3>
+                    <p class="text-gray-400 mt-2">
+                        STLC, SDLC, Test Cases, Bug Life Cycle, Regression Testing
+                    </p>
+                </div>
+
+                <!-- Skill 2 -->
+                <div class="bg-slate-900 p-7 rounded-xl text-center hover:bg-slate-800 transition">
+                    <i class="fa-solid fa-robot text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-bold">Automation Testing</h3>
+                    <p class="text-gray-400 mt-2">
+                        Selenium WebDriver, TestNG, POM, Maven
+                    </p>
+                </div>
+
+                <!-- Skill 3 -->
+                <div class="bg-slate-900 p-7 rounded-xl text-center hover:bg-slate-800 transition">
+                    <i class="fa-brands fa-java text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-bold">Java</h3>
+                    <p class="text-gray-400 mt-2">
+                        Core Java, OOPs, Collections, Exception Handling
+                    </p>
+                </div>
+
+                <!-- Skill 4 -->
+                <div class="bg-slate-900 p-7 rounded-xl text-center hover:bg-slate-800 transition">
+                    <i class="fa-solid fa-database text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-bold">Database</h3>
+                    <p class="text-gray-400 mt-2">
+                        SQL, SQL Server, Queries, CRUD Operations
+                    </p>
+                </div>
+
+                <!-- Skill 5 -->
+                <div class="bg-slate-900 p-7 rounded-xl text-center hover:bg-slate-800 transition">
+                    <i class="fa-solid fa-code text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-bold">C# & .NET</h3>
+                    <p class="text-gray-400 mt-2">
+                        C# Programming, .NET Framework
+                    </p>
+                </div>
+
+                <!-- Skill 6 -->
+                <div class="bg-slate-900 p-7 rounded-xl text-center hover:bg-slate-800 transition">
+                    <i class="fa-brands fa-python text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-bold">Python</h3>
+                    <p class="text-gray-400 mt-2">
+                        Python Fundamentals, GUI Project Development
+                    </p>
+                </div>
+
+                <!-- Skill 7 -->
+                <div class="bg-slate-900 p-7 rounded-xl text-center hover:bg-slate-800 transition">
+                    <i class="fa-brands fa-html5 text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-bold">HTML & CSS</h3>
+                    <p class="text-gray-400 mt-2">
+                        HTML5, CSS, Tailwind CSS
+                    </p>
+                </div>
+
+                <!-- Skill 8 -->
+                <div class="bg-slate-900 p-7 rounded-xl text-center hover:bg-slate-800 transition">
+                    <i class="fa-brands fa-js text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-bold">JavaScript</h3>
+                    <p class="text-gray-400 mt-2">
+                        JavaScript Fundamentals
+                    </p>
+                </div>
+
+                <!-- Skill 9 -->
+                <div class="bg-slate-900 p-7 rounded-xl text-center hover:bg-slate-800 transition">
+                    <i class="fa-brands fa-git-alt text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-bold">Tools</h3>
+                    <p class="text-gray-400 mt-2">
+                        Eclipse, VS Code, Git, GitHub
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= EXPERIENCE SECTION ================= -->
+
+    <section id="experience" class="bg-slate-900 py-20 px-6">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-center mb-4">
+                My <span class="text-sky-400">Experience</span>
+            </h2>
+
+            <p class="text-gray-400 text-center mb-12">
+                My professional experience and technical training.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- QSpiders -->
+                <div class="bg-slate-800 p-8 rounded-xl border-l-4 border-sky-400">
+
+                    <i class="fa-solid fa-laptop-code text-sky-400 text-3xl mb-5"></i>
+
+                    <h3 class="text-2xl font-bold">
+                        Software Testing Trainee
+                    </h3>
+
+                    <p class="text-sky-400 font-semibold mt-2">
+                        QSpiders - Software Testing Training Institute
+                    </p>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        April 2026 – September 2026 | 6 Months
+                    </p>
+
+                    <h4 class="font-bold mt-6 mb-3">
+                        Technical Skills & Training
+                    </h4>
+
+                    <ul class="list-disc ml-5 text-gray-300 space-y-2">
+                        <li>Manual Testing</li>
+                        <li>Automation Testing</li>
+                        <li>Core Java Programming</li>
+                        <li>Selenium WebDriver</li>
+                        <li>Selenium Automation Framework</li>
+                        <li>TestNG</li>
+                        <li>Page Object Model (POM)</li>
+                        <li>SQL Fundamentals</li>
+                    </ul>
+
+                    <div class="flex flex-wrap gap-2 mt-6">
+                        <span class="bg-slate-700 px-3 py-1 rounded-full text-sm">Manual Testing</span>
+                        <span class="bg-slate-700 px-3 py-1 rounded-full text-sm">Selenium</span>
+                        <span class="bg-slate-700 px-3 py-1 rounded-full text-sm">Java</span>
+                        <span class="bg-slate-700 px-3 py-1 rounded-full text-sm">TestNG</span>
+                    </div>
+
+                </div>
+                  <!-- iVerticals -->
+                <div class="bg-slate-800 p-8 rounded-xl border-l-4 border-sky-400">
+
+                    <i class="fa-solid fa-building text-sky-400 text-3xl mb-5"></i>
+
+                    <h3 class="text-2xl font-bold">
+                        Software Development Intern
+                    </h3>
+
+                    <p class="text-sky-400 font-semibold mt-2">
+                        iVerticals IT Solutions Pvt. Ltd.
+                    </p>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        January 2026 – March 2026 | 3 Months
+                    </p>
+
+                    <h4 class="font-bold mt-6 mb-3">
+                        Technical Skills & Responsibilities
+                    </h4>
+
+                    <ul class="list-disc ml-5 text-gray-300 space-y-2">
+                        <li>C# Programming Language</li>
+                        <li>.NET Framework</li>
+                        <li>SQL Server</li>
+                        <li>SQL Queries</li>
+                        <li>Database Operations</li>
+                        <li>Software Development and Testing Exposure</li>
+                    </ul>
+
+                    <div class="flex flex-wrap gap-2 mt-6">
+                        <span class="bg-slate-700 px-3 py-1 rounded-full text-sm">C#</span>
+                        <span class="bg-slate-700 px-3 py-1 rounded-full text-sm">.NET</span>
+                        <span class="bg-slate-700 px-3 py-1 rounded-full text-sm">SQL Server</span>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROJECTS SECTION ================= -->
+
+    <section id="projects" class="py-20 px-6">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-center mb-4">
+                My <span class="text-sky-400">Projects</span>
+            </h2>
+
+            <p class="text-gray-400 text-center mb-12">
+                Academic, development and automation projects.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+
+                <!-- PROJECT 1 -->
+                <div class="bg-slate-900 p-7 rounded-xl border border-slate-800 hover:border-sky-400 transition">
+
+                    <i class="fa-solid fa-laptop-code text-3xl text-sky-400 mb-5"></i>
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        GUI-Based Website Development
+                    </h3>
+
+                    <p class="text-gray-300 leading-7">
+                        Developed a GUI-based responsive website as part
+                        of an HCL project using Python. Gained practical
+                        exposure to Python-based development and
+                        user interface design.
+                    </p>
+
+                    <p class="text-sky-400 mt-5 font-semibold">
+                        Technologies:
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 mt-3">
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Python</span>
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">GUI</span>
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Responsive Design</span>
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 2 -->
+                <div class="bg-slate-900 p-7 rounded-xl border border-slate-800 hover:border-sky-400 transition">
+
+                    <i class="fa-solid fa-shirt text-3xl text-sky-400 mb-5"></i>
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        Personalized Clothing Website
+                    </h3>
+
+                    <p class="text-gray-300 leading-7">
+                        Developed a mini semester project showcasing
+                        a clothing website focused on personalized
+                        styling. The project presents clothing choices
+                        and a user-friendly shopping experience.
+                    </p>
+
+                    <p class="text-sky-400 mt-5 font-semibold">
+                        Project Type:
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 mt-3">
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Web Development</span>
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">UI Design</span>
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Academic Project</span>
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 3 -->
+                <div class="bg-slate-900 p-7 rounded-xl border border-slate-800 hover:border-sky-400 transition">
+
+    <i class="fa-solid fa-robot text-3xl text-sky-400 mb-5"></i>
+
+    <h3 class="text-2xl font-bold mb-3">
+        OrangeHRM Automation Framework
+    </h3>
+
+    <p class="text-gray-300 leading-7">
+        Developing a Selenium-based automation framework
+        for the OrangeHRM application using Java and Maven.
+        Implementing the Page Object Model (POM) design
+        pattern to maintain reusable and organized test scripts.
+        Working on automating login and other application
+        functionalities with TestNG.
+    </p>
+
+    <p class="text-sky-400 mt-5 font-semibold">
+        Technologies:
+    </p>
+
+    <div class="flex flex-wrap gap-2 mt-3">
+
+        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Java</span>
+
+        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Selenium WebDriver</span>
+
+        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Maven</span>
+
+        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">TestNG</span>
+
+        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">POM</span>
+
+        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Eclipse</span>
+
+    </div>
+
+    <a href="https://github.com/Muskan143/Orange-HRM-Framework-Automation"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="inline-block text-sky-400 mt-5 hover:underline">
+
+        View Project on GitHub →
+
+    </a>
+
+</div>
+
+
+                <!-- PROJECT 4 -->
+                <div class="bg-slate-900 p-7 rounded-xl border border-slate-800 hover:border-sky-400 transition">
+
+                    <i class="fa-solid fa-graduation-cap text-3xl text-sky-400 mb-5"></i>
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        Student Management System
+                    </h3>
+
+                    <p class="text-gray-300 leading-7">
+                        Developed a Java-based application to manage
+                        student records. Implemented object-oriented
+                        programming concepts and operations for adding,
+                        viewing, updating and managing student information.
+                    </p>
+
+                    <p class="text-sky-400 mt-5 font-semibold">
+                        Technologies:
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 mt-3">
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Java</span>
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">OOPs</span>
+                    </div>
+
+                    <a href="https://github.com/Muskan143/Student-Management-System"
+                    target="_blank" rel="noopener noreferrer"
+                    class="inline-block text-sky-400 mt-5 hover:underline">
+                        View Project on GitHub →
+                    </a>
+
+                </div>
+
+
+                <!-- PROJECT 5 -->
+                <div class="bg-slate-900 p-7 rounded-xl border border-slate-800 hover:border-sky-400 transition">
+
+                    <i class="fa-solid fa-gamepad text-3xl text-sky-400 mb-5"></i>
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        Flappy Bird Game
+                    </h3>
+
+                    <p class="text-gray-300 leading-7">
+                        Developed a desktop-based Flappy Bird game
+                        using Java Swing. Created separate game components
+                        for bird movement, pipes, game panel, collision
+                        detection and gameplay logic.
+                    </p>
+
+                    <p class="text-sky-400 mt-5 font-semibold">
+                        Technologies:
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 mt-3">
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Java</span>
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">Java Swing</span>
+                        <span class="bg-slate-800 px-3 py-1 rounded-full text-sm">OOPs</span>
+                    </div>
+
+                    <a href="https://github.com/Muskan143/FlappyBirdGame"
+                    target="_blank" rel="noopener noreferrer"
+                    class="inline-block text-sky-400 mt-5 hover:underline">
+                        View Project on GitHub →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- GitHub Profile Button -->
+            <div class="text-center mt-12">
+
+                <a href="https://github.com/Muskan143"
+                target="_blank" rel="noopener noreferrer"
+                class="inline-block bg-sky-500 hover:bg-sky-600 px-8 py-3 rounded-lg font-semibold transition">
+
+                    <i class="fa-brands fa-github mr-2"></i>
+                    Explore My GitHub Projects
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= EDUCATION SECTION ================= -->
+
+    <section id="education" class="bg-slate-900 py-20 px-6">
+
+        <div class="max-w-5xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-center mb-12">
+                My <span class="text-sky-400">Education</span>
+            </h2>
+
+            <div class="space-y-6">
+
+                <div class="bg-slate-800 p-7 rounded-xl border-l-4 border-sky-400">
+
+                    <h3 class="text-xl font-bold">
+                        B.Tech – Computer Science and Engineering
+                    </h3>
+
+                    <p class="text-sky-400 mt-2">
+                        HR Institute of Technology, Ghaziabad
+                    </p>
+
+                    <p class="text-gray-400 mt-1">2026</p>
+
+                </div>
+
+
+                <div class="bg-slate-800 p-7 rounded-xl border-l-4 border-sky-400">
+
+                    <h3 class="text-xl font-bold">
+                        Polytechnic – Computer Science and Engineering
+                    </h3>
+
+                    <p class="text-sky-400 mt-2">
+                        HRIET, Ghaziabad
+                    </p>
+
+                    <p class="text-gray-400 mt-1">2023</p>
+
+                </div>
+
+
+                <div class="bg-slate-800 p-7 rounded-xl border-l-4 border-sky-400">
+
+                    <h3 class="text-xl font-bold">
+                        Class X
+                    </h3>
+
+                    <p class="text-sky-400 mt-2">
+                        St. Mary's Christian School
+                    </p>
+
+                    <p class="text-gray-400 mt-1">2020</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CERTIFICATIONS SECTION ================= -->
+
+    <!-- CERTIFICATIONS SECTION -->
+<section id="certifications" class="py-16 px-6 bg-slate-900 text-white">
+
+    <div class="max-w-6xl mx-auto">
+
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+            My <span class="text-sky-400">Certifications</span>
+        </h2>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- 1 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Introduction to Software Testing</h3>
+                <p class="text-sky-400 mt-2">Simplilearn</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: May 2026</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: SQL Server Management Studio 22, Java</p>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">No Code + AI: How Testing Teams Can Automate Faster in 2026</h3>
+                <p class="text-sky-400 mt-2">HCL GUVI</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: April 2026</p>
+                <p class="text-gray-300 text-sm mt-3">Credential ID: 66w1R7h96175i4ZJ2g</p>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Perform Basic String Formatting in C#</h3>
+                <p class="text-sky-400 mt-2">Microsoft</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: January 2026</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: C# String Formatting</p>
+            </div>
+
+            <!-- 4 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">OOPS Using Java</h3>
+                <p class="text-sky-400 mt-2">Simplilearn</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: January 2026</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: Java, Object-Oriented Programming</p>
+            </div>
+
+            <!-- 5 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">GUVI Full Stack Development Program</h3>
+                <p class="text-sky-400 mt-2">HCL GUVI</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: January 2026</p>
+                <p class="text-gray-300 text-sm mt-3">Credential ID: 6K12JzVA7s4v28678a</p>
+                <p class="text-gray-300 text-sm mt-2">Skills: HTML5, CSS</p>
+            </div>
+
+            <!-- 6 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Generative AI</h3>
+                <p class="text-sky-400 mt-2">LinkedIn</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: January 2026</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: Artificial Intelligence, Generative AI</p>
+            </div>
+
+            <!-- 7 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Introduction to Front End Development</h3>
+                <p class="text-sky-400 mt-2">Simplilearn</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: January 2026</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: Front-End Development</p>
+            </div>
+
+            <!-- 8 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Introduction to Generative AI Studio</h3>
+                <p class="text-sky-400 mt-2">Simplilearn</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: January 2026</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: Generative AI Studio</p>
+            </div>
+
+            <!-- 9 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Oracle Cloud Infrastructure 2025 Certified Foundations Associate</h3>
+                <p class="text-sky-400 mt-2">Oracle</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: September 2025</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: Oracle Cloud, Oracle Cloud Infrastructure</p>
+            </div>
+
+            <!-- 10 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Project Management Fundamentals</h3>
+                <p class="text-sky-400 mt-2">IBM</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: August 2025</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: Project Management, Web Projects</p>
+            </div>
+
+            <!-- 11 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Cybersecurity Fundamentals</h3>
+                <p class="text-sky-400 mt-2">IBM</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: August 2025</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: Cybersecurity</p>
+            </div>
+
+            <!-- 12 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">AI Literacy</h3>
+                <p class="text-sky-400 mt-2">IBM</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: August 2025</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: AI Literacy</p>
+            </div>
+
+            <!-- 13 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Web Development Fundamentals</h3>
+                <p class="text-sky-400 mt-2">IBM</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: August 2025</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: HTML, CSS, Responsive Web Design</p>
+            </div>
+
+            <!-- 14 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Python Programming Using GUI</h3>
+                <p class="text-sky-400 mt-2">HCL GUVI</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: September 2024</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: Python, OOPS</p>
+            </div>
+
+            <!-- 15 -->
+            <div class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+                <h3 class="text-lg font-bold">Artificial Intelligence Fundamentals</h3>
+                <p class="text-sky-400 mt-2">IBM</p>
+                <p class="text-gray-400 text-sm mt-2">Issued: May 2025</p>
+                <p class="text-gray-300 text-sm mt-3">Skills: Artificial Intelligence</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section id="contact" class="bg-slate-900 py-20 px-6">
+
+        <div class="max-w-4xl mx-auto text-center">
+
+            <h2 class="text-4xl font-bold mb-5">
+                Contact <span class="text-sky-400">Me</span>
+            </h2>
+
+            <p class="text-gray-300 mb-10">
+                I am open to opportunities in Software Testing,
+                Quality Assurance and Automation Testing.
+                Feel free to connect with me.
+            </p>
+
+            <div class="grid sm:grid-cols-3 gap-6">
+
+                <!-- Email -->
+<a href="mailto:me.muskan143@gmail.com"
+   class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+
+    <i class="fa-solid fa-envelope text-3xl text-sky-400 mb-4"></i>
+
+    <h3 class="font-bold">Email</h3>
+
+    <p class="text-gray-400 text-sm mt-2">
+        me.muskan143@gmail.com
+    </p>
+
+</a>
+
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/muskan143/"
+                target="_blank" rel="noopener noreferrer"
+                class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+
+                    <i class="fa-brands fa-linkedin text-3xl text-sky-400 mb-4"></i>
+
+                    <h3 class="font-bold">LinkedIn</h3>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        Connect with Me
+                    </p>
+
+                </a>
+
+
+                <!-- GitHub -->
+                <a href="https://github.com/Muskan143"
+                target="_blank" rel="noopener noreferrer"
+                class="bg-slate-800 p-6 rounded-xl hover:bg-slate-700 transition">
+
+                    <i class="fa-brands fa-github text-3xl text-sky-400 mb-4"></i>
+
+                    <h3 class="font-bold">GitHub</h3>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        Explore My Work
+                    </p>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-slate-950 text-center py-7 border-t border-slate-800">
+
+        <h2 class="text-2xl font-bold text-sky-400 mb-3">
+            Muskan.
+        </h2>
+
+        <p class="text-gray-400">
+            Building skills. Creating solutions. Growing every day.
+        </p>
+
+        <div class="flex justify-center gap-6 mt-5 text-xl">
+
+            <a href="https://github.com/Muskan143"
+            target="_blank" rel="noopener noreferrer"
+            class="hover:text-sky-400">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/muskan143/"
+            target="_blank" rel="noopener noreferrer"
+            class="hover:text-sky-400">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+        </div>
+
+        <p class="text-gray-500 text-sm mt-6">
+            © <span id="year"></span> Muskan. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
